@@ -1,1 +1,0 @@
-https://www.notion.so/yoonseoooooo/deviceQuery-4fba887800b8474282c179101f7ab427
