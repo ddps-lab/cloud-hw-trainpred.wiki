@@ -11,5 +11,5 @@ DCGM data feature
 > https://yoonseoooooo.notion.site/DCGM-8e171c881c3e4d5584b4665631631da8
 
 인스턴스별로 다른 고정데이터 (devicequery + compute_capacity + dcgm)
->[devicequery_plusDCGM_result.csv](https://github.com/ddps-lab/cloud-hw-trainpred/files/9137588/devicequery_plusDCGM_result.csv)
+> [devicequery_plusDCGM_result.csv](https://github.com/ddps-lab/cloud-hw-trainpred/files/9137646/devicequery_plusDCGM_result.csv)
  
