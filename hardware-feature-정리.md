@@ -8,4 +8,4 @@ Hardware data (nvidia-smi + devicequery)
 > https://yoonseoooooo.notion.site/Hardware-data-nvidia-smi-devicequery-459fac90198b4c87ae0ee81d5ea0dd90
 
 DCGM data 
-> https://www.notion.so/yoonseoooooo/DCGM-8e171c881c3e4d5584b4665631631da8
+> https://yoonseoooooo.notion.site/DCGM-8e171c881c3e4d5584b4665631631da8
