@@ -7,5 +7,9 @@ deviceQuery 정리
 Hardware data (nvidia-smi + devicequery)
 > https://yoonseoooooo.notion.site/Hardware-data-nvidia-smi-devicequery-459fac90198b4c87ae0ee81d5ea0dd90
 
-DCGM data 
+DCGM data feature
 > https://yoonseoooooo.notion.site/DCGM-8e171c881c3e4d5584b4665631631da8
+
+인스턴스별로 다른 고정데이터 (devicequery + compute_capacity + dcgm)
+>[devicequery_plusDCGM_result.csv](https://github.com/ddps-lab/cloud-hw-trainpred/files/9137588/devicequery_plusDCGM_result.csv)
+ 
